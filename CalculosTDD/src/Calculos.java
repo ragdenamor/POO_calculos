@@ -10,7 +10,10 @@ public class Calculos {
      * @return sumatoria
      */
     int sumarSerie(int x, int y) {
-        throw new UnsupportedOperationException("En construcción.");
+        int sumar=0;
+        for(int i =x, i<y; i++)
+            suma=suma+i;
+        return suma;
     }
 
     /**
@@ -21,7 +24,8 @@ public class Calculos {
      * @return valor absoluto
      */
     float absoluto(float num) {
-        throw new UnsupportedOperationException("En construcción.");
+        float res=Math.abs(num);
+        return res;
     }
 
     /**
