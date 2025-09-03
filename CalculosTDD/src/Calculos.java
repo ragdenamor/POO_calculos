@@ -36,7 +36,18 @@ public class Calculos {
      * @return cantidad de vocales
      */
     int vocales(String texto) {
-        throw new UnsupportedOperationException("En construcción.");
+         if (texto == null) {
+        return 0;
+    }
+    int contador = 0;
+    String vocales = "aeiouAEIOU";
+    for (char c : texto.toCharArray()) {
+        if (vocales.indexOf(c) != -1) {
+            contador++;
+        }
+    }
+    return contador;
+
     }
 
     /**
@@ -48,7 +59,8 @@ public class Calculos {
      * @return texto invertida
      */
     String invertir(String texto) {
-        throw new UnsupportedOperationException("En construcción.");
+         return new StringBuilder(texto).reverse().toString();
+
     }
 
 }
